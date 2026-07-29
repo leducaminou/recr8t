@@ -1,0 +1,1275 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "submit": "Soumettre",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "clear": "Effacer",
+    "or": "ou",
+    "yes": "Oui",
+    "no": "Non",
+    "required": "Obligatoire",
+    "optional": "Optionnel",
+    "viewAll": "Voir tout"
+  },
+  "nav": {
+    "home": "Accueil",
+    "jobs": "Offres d'emploi",
+    "companies": "Entreprises",
+    "login": "Se connecter",
+    "register": "S'inscrire",
+    "dashboard": "Tableau de bord",
+    "profile": "Profil",
+    "logout": "Se déconnecter",
+    "language": "Langue"
+  },
+  "auth": {
+    "login": {
+      "title": "Connexion",
+      "subtitle": "Accédez à votre espace",
+      "email": "Adresse email",
+      "password": "Mot de passe",
+      "submit": "Se connecter",
+      "submitting": "Connexion en cours...",
+      "showPassword": "Afficher le mot de passe",
+      "hidePassword": "Masquer le mot de passe",
+      "forgotPassword": "Mot de passe oublié ?",
+      "noAccount": "Pas encore de compte ?",
+      "createAccount": "Créer un compte",
+      "registerCandidate": "Créer un compte candidat",
+      "registerCompany": "Créer un compte entreprise",
+      "error": {
+        "invalidCredentials": "Email ou mot de passe incorrect",
+        "emailNotVerified": "Veuillez vérifier votre email avant de vous connecter",
+        "accountDeleted": "Ce compte a été supprimé"
+      }
+    },
+    "register": {
+      "candidate": {
+        "title": "Créer un compte candidat",
+        "subtitle": "Trouvez les meilleures opportunités",
+        "email": "Adresse email",
+        "password": "Mot de passe",
+        "confirmPassword": "Confirmer le mot de passe",
+        "submit": "Créer mon compte",
+        "alreadyAccount": "Déjà un compte ?",
+        "terms": "En créant un compte, vous acceptez nos conditions d'utilisation"
+      },
+      "company": {
+        "title": "Créer un compte entreprise",
+        "subtitle": "Recrutez les meilleurs talents",
+        "companyName": "Nom de l'entreprise",
+        "email": "Email professionnel",
+        "password": "Mot de passe",
+        "confirmPassword": "Confirmer le mot de passe",
+        "sector": "Secteur d'activité",
+        "size": "Taille de l'entreprise",
+        "type": "Type d'organisation",
+        "country": "Pays",
+        "city": "Ville",
+        "submit": "Créer mon compte"
+      }
+    },
+    "verifyEmail": {
+      "title": "Vérifiez votre email",
+      "subtitle": "Un email de vérification a été envoyé à {email}",
+      "description": "Cliquez sur le lien dans l'email pour activer votre compte.",
+      "resend": "Renvoyer l'email",
+      "resendSuccess": "Email renvoyé avec succès",
+      "resendError": "Erreur lors du renvoi. Réessayez dans quelques instants."
+    },
+    "resetPassword": {
+      "request": {
+        "title": "Mot de passe oublié",
+        "subtitle": "Entrez votre email pour recevoir un lien de réinitialisation",
+        "email": "Adresse email",
+        "submit": "Envoyer le lien",
+        "success": "Un email a été envoyé à {email}",
+        "backToLogin": "Retour à la connexion"
+      },
+      "confirm": {
+        "title": "Nouveau mot de passe",
+        "password": "Nouveau mot de passe",
+        "confirmPassword": "Confirmer le mot de passe",
+        "submit": "Réinitialiser le mot de passe",
+        "success": "Votre mot de passe a été modifié",
+        "tokenExpired": "Ce lien a expiré. Demandez-en un nouveau.",
+        "tokenUsed": "Ce lien a déjà été utilisé."
+      }
+    }
+  },
+  "landing": {
+    "hero": {
+      "badge": "Recrutement intelligent",
+      "title": "Recrutez mieux, <accent>postulez plus vite</accent>",
+      "description": "Publiez des offres, recevez des candidatures qualifiées et recrutez plus efficacement.",
+      "ctaPrimary": "Publier une offre",
+      "ctaSecondary": "Trouver un emploi",
+      "imageAlt": "Interface de recrutement — matching intelligent entre candidats et offres d'emploi",
+      "stats": {
+        "offersValue": "5 000+",
+        "offersLabel": "Offres",
+        "companiesValue": "1 200+",
+        "companiesLabel": "Entreprises",
+        "candidatesValue": "50 000+",
+        "candidatesLabel": "Candidats"
+      }
+    },
+    "sections": {
+      "recentJobs": "Offres récentes",
+      "verifiedCompanies": "Entreprises vérifiées",
+      "popularJobs": "Métiers populaires"
+    }
+  },
+  "candidateSidebar": {
+    "dashboard": "Tableau de bord",
+    "sectionProfile": "Mon profil",
+    "profile": "Profil",
+    "cvs": "Mes CV",
+    "kyc": "Vérification",
+    "sectionJobs": "Emploi",
+    "applications": "Candidatures",
+    "favorites": "Favoris",
+    "alerts": "Alertes emploi",
+    "sectionAccount": "Compte",
+    "browse": "Offres",
+    "settings": "Paramètres",
+    "bottomHome": "Accueil",
+    "bottomJobs": "Offres",
+    "bottomApplications": "Candidatures"
+  },
+  "companySidebar": {
+    "dashboard": "Tableau de bord",
+    "sectionRecruitment": "Recrutement",
+    "jobs": "Mes offres",
+    "cvtheque": "CVthèque",
+    "cvthequeLocked": "CVthèque 🔒",
+    "analytics": "Analytics",
+    "sectionCompany": "Entreprise",
+    "team": "Équipe",
+    "companyProfile": "Profil entreprise",
+    "settings": "Paramètres",
+    "bottomHome": "Accueil",
+    "bottomJobs": "Offres",
+    "bottomApplications": "Candidatures",
+    "upgradePlanTitle": "Plan {plan}",
+    "upgradePlanDesc": "Passez au PRO pour accéder à toutes les fonctionnalités"
+  },
+  "candidate": {
+    "dashboard": {
+      "title": "Tableau de bord",
+      "greeting": "Bonjour, {name} 👋",
+      "greetingSubtitle": "Voici un aperçu de votre activité sur Recr8t.",
+      "profileScore": "Profil complété",
+      "applications": "{count, plural, one {Candidature} other {Candidatures}}",
+      "favorites": "{count, plural, one {Offre sauvegardée} other {Offres sauvegardées}}",
+      "cvs": "{count, plural, one {CV téléversé} other {CV téléversés}}",
+      "recentApplications": {
+        "title": "Candidatures récentes",
+        "viewAll": "Tout voir",
+        "empty": "Aucune candidature",
+        "emptyDesc": "Explorez les offres et postulez.",
+        "browse": "Parcourir les offres"
+      },
+      "recommended": {
+        "title": "Recommandées pour vous",
+        "threshold": "Score ≥ 40%",
+        "viewAll": "Voir toutes",
+        "empty": "Complétez votre profil pour voir les recommandations",
+        "emptyDesc": "Notre algorithme analyse vos compétences pour trouver les meilleures offres.",
+        "completeProfile": "Compléter mon profil"
+      },
+      "kyc": {
+        "notSubmitted": "Vérifiez votre identité pour pouvoir postuler",
+        "notSubmittedDesc": "Le KYC est requis avant toute candidature. Délai : 24h ouvrées.",
+        "verify": "Vérifier",
+        "rejected": "Vérification refusée",
+        "resubmit": "Resoumettre",
+        "pending": "Votre vérification d'identité est en cours. Délai estimé : 24h ouvrées."
+      }
+    },
+    "onboarding": {
+      "title": "Compléter mon profil",
+      "stepsCompleted": "{done}/{total} étapes complétées",
+      "steps": {
+        "cv": "Créer et publier votre CV natif",
+        "personalInfo": "Compléter vos informations personnelles",
+        "skills": "Ajouter des compétences",
+        "skillsMin": "Ajouter au moins 3 compétences",
+        "experience": "Ajouter une expérience professionnelle",
+        "education": "Ajouter une formation",
+        "kyc": "Vérifier votre identité (KYC)",
+        "photo": "Ajouter une photo de profil",
+        "publishCv": "Publier votre CV"
+      },
+      "cvBanner": {
+        "title": "Nouveau : CV natif disponible",
+        "description": "Complétez votre profil directement sur la plateforme pour des correspondances plus précises.",
+        "action": "Créer mon CV"
+      }
+    },
+    "profile": {
+      "title": "Mon profil",
+      "info": "Informations",
+      "skills": "Compétences",
+      "experience": "Expériences",
+      "education": "Formations",
+      "cvs": "Mes CV"
+    },
+    "kyc": {
+      "title": "Vérification d'identité",
+      "description": "Téléversez votre CNI ou passeport pour valider votre identité",
+      "delay": "Délai de validation : 24h ouvrées",
+      "status": {
+        "NOT_SUBMITTED": "Non soumis",
+        "PENDING": "En cours de vérification",
+        "VERIFIED": "Identité vérifiée",
+        "REJECTED": "Rejeté"
+      }
+    },
+    "applications": {
+      "title": "Mes candidatures",
+      "status": {
+        "SUBMITTED": "Soumise",
+        "SHORTLISTED": "Présélectionné(e)",
+        "INTERVIEW": "Entretien",
+        "REJECTED": "Refusée",
+        "HIRED": "Recruté(e)"
+      }
+    },
+    "badges": {
+      "PROFILE_COMPLETE": "Profil complet",
+      "CV_VERIFIED": "CV vérifié",
+      "TOP_CANDIDATE": "Top Candidat"
+    },
+    "cv": {
+      "motivation": {
+        "addExperience": "Ajoutez vos expériences professionnelles pour renforcer votre profil.",
+        "addCertification": "Une certification peut faire la différence auprès des recruteurs.",
+        "addLanguage": "Indiquez vos langues pour vous démarquer à l'international.",
+        "addProject": "Vos projets illustrent concrètement vos compétences.",
+        "addPortfolio": "Un portfolio valorise votre travail et attire les recruteurs.",
+        "addAchievements": "Partagez vos réalisations marquantes pour impressionner.",
+        "published": "Votre CV est publié — continuez à l'améliorer pour atteindre le niveau Expert !",
+        "badgeEarned": "Félicitations ! Vous venez de débloquer un nouveau badge.",
+        "firstExperience": "Renseignez votre première expérience pour atteindre le niveau Confirmé."
+      },
+      "rec": {
+        "sectionLabel": "Recommandations pour améliorer votre CV",
+        "allDone": "Votre CV est complet — vous avez renseigné toutes les sections clés !",
+        "addExperience": "Ajoutez au moins une expérience professionnelle",
+        "addEducation": "Renseignez votre formation pour rassurer les recruteurs",
+        "addSkills": "Listez vos compétences techniques et interpersonnelles",
+        "addLanguage": "Indiquez vos langues pour vous démarquer",
+        "addCertification": "Une certification renforce la crédibilité de votre profil",
+        "addProjects": "Montrez vos projets pour illustrer vos compétences",
+        "addAchievements": "Mettez en avant vos réalisations clés",
+        "addPortfolio": "Partagez votre portfolio pour attirer l'attention",
+        "addSummary": "Un résumé percutant capte l'attention des recruteurs en 10 secondes"
+      }
+    }
+  },
+  "company": {
+    "dashboard": {
+      "title": "Tableau de bord recruteur",
+      "newJob": "Nouvelle offre",
+      "kpi": {
+        "activeJobs": "Offres actives",
+        "activeJobsSub": "sur {count} publiées",
+        "applications": "Candidatures",
+        "applicationsSub": "30 derniers jours",
+        "views": "Vues totales",
+        "conversion": "Taux de conversion",
+        "conversionSub": "Entretien + Recruté(e)"
+      },
+      "chart": {
+        "title": "Candidatures — 30 derniers jours",
+        "empty": "Aucune candidature sur cette période",
+        "received": "Reçues",
+        "advanced": "Avancées"
+      },
+      "statusDistribution": {
+        "title": "Statuts candidatures",
+        "empty": "Aucune donnée"
+      },
+      "recentApplications": {
+        "title": "Dernières candidatures",
+        "viewAll": "Voir tout",
+        "empty": "Aucune candidature reçue"
+      },
+      "topJobs": {
+        "title": "Offres les plus actives",
+        "viewAll": "Tout voir",
+        "empty": "Aucune offre publiée",
+        "createFirst": "Créer une offre"
+      },
+      "unverified": {
+        "title": "Compte non vérifié",
+        "rejected": "Votre vérification a été refusée. {reason}",
+        "suspended": "Votre compte est suspendu. Contactez le support.",
+        "resubmit": "Re-soumettre les documents"
+      },
+      "applicationStatus": {
+        "SUBMITTED": "Soumise",
+        "SHORTLISTED": "Présélectionnée",
+        "INTERVIEW": "Entretien",
+        "REJECTED": "Refusée",
+        "HIRED": "Recruté(e)"
+      }
+    },
+    "onboarding": {
+      "steps": {
+        "email": "Email vérifié",
+        "documents": "Documents uploadés",
+        "pending": "Validation en attente"
+      }
+    },
+    "status": {
+      "PENDING_EMAIL": "Email non vérifié",
+      "PENDING_DOCS": "Documents requis",
+      "UNDER_REVIEW": "En cours de vérification",
+      "VERIFIED": "Vérifiée",
+      "REJECTED": "Rejetée",
+      "SUSPENDED": "Suspendue"
+    }
+  },
+  "jobs": {
+    "search": {
+      "title": "Offres d'emploi",
+      "placeholder": "Rechercher une offre...",
+      "filters": {
+        "sector": "Secteur",
+        "jobCategory": "Métier",
+        "location": "Localisation",
+        "contractType": "Type de contrat",
+        "experience": "Expérience",
+        "education": "Formation",
+        "remote": "Télétravail",
+        "salary": "Salaire minimum"
+      },
+      "noResults": "Aucune offre ne correspond à votre recherche",
+      "loadMore": "Charger plus"
+    },
+    "card": {
+      "new": "Nouvelle",
+      "compatible": "{score}% compatible",
+      "remote": "Télétravail",
+      "salary": "{min} - {max} {currency}",
+      "apply": "Postuler",
+      "viewDetails": "Voir le détail"
+    },
+    "status": {
+      "DRAFT": "Brouillon",
+      "PUBLISHED": "Publiée",
+      "CLOSED": "Clôturée",
+      "EXPIRED": "Expirée",
+      "SUSPENDED": "Suspendue"
+    },
+    "create": {
+      "title": "Nouvelle offre",
+      "steps": {
+        "template": "Choisir un modèle",
+        "customize": "Personnaliser",
+        "questions": "Questions",
+        "preview": "Prévisualisation"
+      },
+      "contactDetected": "Votre annonce contient un contact direct — retirez-le avant de publier.",
+      "saveDraft": "Sauvegarder en brouillon",
+      "publish": "Publier maintenant"
+    },
+    "detail": {
+      "backToJobs": "Retour aux offres",
+      "description": "Description",
+      "missions": "Missions",
+      "requirements": "Profil recherché",
+      "skills": "Compétences requises",
+      "similarJobs": "Offres similaires",
+      "verifiedCompany": "Entreprise vérifiée",
+      "verified": "Vérifié",
+      "remote": "Télétravail",
+      "publishedToday": "Publiée aujourd'hui",
+      "publishedDaysAgo": "Publiée il y a {days} jour(s)",
+      "apply": "Postuler à cette offre",
+      "alreadyApplied": "Candidature déjà envoyée",
+      "loginToApply": "Se connecter pour postuler",
+      "sector": "Secteur",
+      "company": {
+        "info": "Informations sur l'entreprise"
+      }
+    },
+    "apply": {
+      "backToOffer": "Retour à l'offre",
+      "steps": {
+        "cv": "Choisir un CV",
+        "questions": "Questions",
+        "confirm": "Confirmation"
+      },
+      "stepProgress": "Étape {current} sur {total}",
+      "cv": {
+        "title": "Sélectionnez votre CV",
+        "description": "Choisissez le CV que vous souhaitez envoyer avec cette candidature.",
+        "noCv": "Aucun CV publié",
+        "noCvDesc": "Créez et publiez un CV avant de postuler.",
+        "createCv": "Créer mon CV →",
+        "defaultBadge": "Par défaut",
+        "error": "Veuillez sélectionner un CV."
+      },
+      "questions": {
+        "title": "Questions de l'employeur",
+        "requiredCount": "{count} question(s) obligatoire(s)",
+        "allOptional": "Toutes les questions sont facultatives",
+        "required": "Cette réponse est obligatoire.",
+        "placeholder": "Votre réponse..."
+      },
+      "confirm": {
+        "title": "Confirmer la candidature",
+        "description": "Vérifiez les informations avant d'envoyer votre candidature.",
+        "selectedCv": "CV sélectionné",
+        "answers": "Vos réponses ({answered}/{total})",
+        "noAnswer": "Sans réponse",
+        "disclaimer": "En soumettant, vous confirmez que vos informations sont exactes et que vous acceptez que {company} accède à votre profil et votre CV. Votre candidature sera traitée uniquement via Recr8t.",
+        "yes": "Oui",
+        "no": "Non"
+      },
+      "actions": {
+        "cancel": "Annuler",
+        "back": "Précédent",
+        "next": "Suivant",
+        "submit": "Envoyer ma candidature",
+        "submitting": "Envoi en cours..."
+      },
+      "success": "Candidature envoyée avec succès !",
+      "errorGeneric": "Une erreur est survenue. Veuillez réessayer.",
+      "errorNetwork": "Erreur réseau. Vérifiez votre connexion."
+    }
+  },
+  "admin": {
+    "dashboard": {
+      "title": "Tableau de bord",
+      "subtitle": "Vue globale de la plateforme · {date}",
+      "kpi": {
+        "users": "Utilisateurs",
+        "usersSub": "{count} candidats",
+        "companies": "Entreprises",
+        "companiesSub": "{count} vérifiées",
+        "publishedJobs": "Offres publiées",
+        "applications": "Candidatures",
+        "conversionRate": "Taux de conversion",
+        "conversionSub": "candidatures / offre",
+        "matchScore": "Score matching moy.",
+        "matchScoreSub": "{count} scores calculés"
+      },
+      "verification": {
+        "title": "Vérification & KYC",
+        "companies": "Entreprises à valider",
+        "companiesEmpty": "Aucune entreprise en attente de validation",
+        "kyc": "KYC Candidats en attente",
+        "kycEmpty": "Aucun KYC en attente",
+        "completeness": "Complétude : {score}%",
+        "pending": "En attente",
+        "underReview": "En revue",
+        "viewAll": "Voir tout"
+      },
+      "insights": {
+        "title": "Insights Recrutement",
+        "jobsByCategory": "Offres par catégorie",
+        "jobsLabel": "offres",
+        "applicationStatus": "Statut des candidatures",
+        "noData": "Aucune donnée disponible",
+        "total": "Total :"
+      },
+      "activity": {
+        "title": "Activité récente",
+        "viewAll": "Voir tout",
+        "empty": "Aucune activité récente",
+        "newUser": "Nouveau compte : {name}",
+        "verifiedCompany": "Entreprise vérifiée : {name}",
+        "newCompany": "Nouvelle entreprise : {name}",
+        "newJob": "Offre publiée : {title}",
+        "newApplication": "Candidature : {name}",
+        "auditLog": "Audit : {action} sur {target}"
+      },
+      "actions": {
+        "title": "Actions requises",
+        "empty": "Aucune action requise",
+        "pendingReports": "Signalements en attente",
+        "pendingReportsDesc": "{count} rapport(s) à traiter — Offres, Entreprises, Utilisateurs",
+        "pastDue": "Abonnements en retard de paiement",
+        "pastDueDesc": "{count} abonnement(s) en retard — relance requise",
+        "suspendedJobs": "Offres suspendues",
+        "suspendedJobsDesc": "{count} offre(s) suspendue(s) — vérification requise",
+        "rejectedKyc": "KYC rejetés à retraiter",
+        "rejectedKycDesc": "{count} candidat(s) dont le KYC a été rejeté"
+      },
+      "footer": {
+        "activeSubscriptions": "Abonnements actifs",
+        "verifiedCompanies": "Entreprises vérifiées",
+        "verifiedKyc": "KYC validés",
+        "activeReports": "Signalements actifs"
+      },
+      "applicationStatus": {
+        "SUBMITTED": "Soumises",
+        "SHORTLISTED": "Présélectionnées",
+        "INTERVIEW": "Entretien",
+        "REJECTED": "Rejetées",
+        "HIRED": "Embauchées"
+      }
+    },
+    "companies": "Entreprises",
+    "kyc": "Vérification KYC",
+    "jobs": "Offres",
+    "users": "Utilisateurs",
+    "taxonomy": "Taxonomie",
+    "settings": "Paramètres",
+    "verify": "Valider",
+    "reject": "Rejeter",
+    "suspend": "Suspendre",
+    "reason": "Motif (obligatoire)",
+    "sidebar": {
+      "dashboard": "Tableau de bord",
+      "sectionVerification": "Vérification",
+      "verifCompanies": "Entreprises",
+      "verifKyc": "KYC Candidats",
+      "verifBadges": "Attribution badges",
+      "sectionModeration": "Modération",
+      "reports": "Signalements",
+      "suspendedJobs": "Offres suspendues",
+      "sectionManagement": "Gestion",
+      "candidates": "Candidats",
+      "applications": "Candidatures",
+      "sectionRevenue": "Revenus",
+      "plans": "Plans tarifaires",
+      "subscriptions": "Abonnements",
+      "invoices": "Factures",
+      "sectionTaxonomy": "Référentiel",
+      "sectors": "Secteurs & Catégories",
+      "skills": "Compétences",
+      "geography": "Géographie",
+      "reference": "Données de référence",
+      "templates": "Templates d'offres",
+      "sectionSystem": "Système",
+      "audit": "Journal d'audit",
+      "notifications": "Notifications"
+    }
+  },
+  "password": {
+    "requirements": "Exigences du mot de passe :",
+    "rules": {
+      "length": "8 à 15 caractères",
+      "upper": "Une lettre majuscule",
+      "lower": "Une lettre minuscule",
+      "number": "Un chiffre",
+      "special": "Un caractère spécial"
+    }
+  },
+  "errors": {
+    "required": "Ce champ est obligatoire",
+    "email": "Adresse email invalide",
+    "minLength": "Minimum {min} caractères",
+    "maxLength": "Maximum {max} caractères",
+    "passwordMatch": "Les mots de passe ne correspondent pas",
+    "passwordWeak": "Le mot de passe doit contenir 8 à 15 caractères avec majuscule, minuscule, chiffre et caractère spécial",
+    "generic": "Une erreur est survenue. Veuillez réessayer.",
+    "unauthorized": "Accès non autorisé",
+    "notFound": "Page introuvable"
+  },
+  "builder": {
+    "sections": {
+      "status": {
+        "saving": "Enregistrement...",
+        "saved": "Enregistré",
+        "error": "Erreur d'enregistrement"
+      },
+      "errors": {
+        "required": "Ce champ est obligatoire",
+        "invalidEmail": "Adresse email invalide",
+        "maxItems": "Maximum {max} éléments"
+      },
+      "actions": {
+        "add": "Ajouter",
+        "remove": "Supprimer"
+      },
+      "personalInfo": {
+        "title": "Informations personnelles",
+        "firstName": "Prénom",
+        "firstNamePlaceholder": "Jean",
+        "lastName": "Nom",
+        "lastNamePlaceholder": "Dupont",
+        "jobTitle": "Titre / Profession",
+        "jobTitlePlaceholder": "Développeur Full Stack",
+        "email": "Email",
+        "emailPlaceholder": "jean.dupont@exemple.fr",
+        "phone": "Téléphone",
+        "phonePlaceholder": "+33 6 12 34 56 78",
+        "location": "Localisation",
+        "locationPlaceholder": "Paris, France",
+        "website": "Site web",
+        "linkedin": "LinkedIn",
+        "github": "GitHub",
+        "photo": "Photo de profil (URL)",
+        "photoUploading": "Chargement...",
+        "photoChange": "Changer la photo",
+        "photoAdd": "Ajouter une photo",
+        "photoHint": "JPG, PNG, WebP — max 4 Mo",
+        "sectionIdentity": "Identité",
+        "sectionContact": "Contact",
+        "sectionSocial": "Réseaux & liens",
+        "photoNotRecommended": "La photo de profil n'est pas recommandée pour ce type de CV ({style})."
+      },
+      "summary": {
+        "title": "Résumé professionnel",
+        "placeholder": "Décrivez votre profil professionnel, vos compétences clés et ce que vous apportez..."
+      },
+      "skills": {
+        "title": "Compétences",
+        "item": "Compétence",
+        "name": "Compétence",
+        "namePlaceholder": "Ex : React, Python, Gestion de projet...",
+        "level": "Niveau",
+        "levelPlaceholder": "Sélectionner un niveau",
+        "noLevel": "Aucun niveau",
+        "category": "Catégorie",
+        "categoryPlaceholder": "Ex : Frontend, Backend, Soft skills...",
+        "levels": {
+          "BEGINNER": "Débutant",
+          "INTERMEDIATE": "Intermédiaire",
+          "ADVANCED": "Avancé",
+          "EXPERT": "Expert"
+        }
+      },
+      "languages": {
+        "title": "Langues",
+        "item": "Langue",
+        "name": "Langue",
+        "namePlaceholder": "Ex : Français, Anglais, Espagnol...",
+        "level": "Niveau",
+        "levelPlaceholder": "Sélectionner un niveau",
+        "levels": {
+          "NATIVE": "Langue maternelle",
+          "C2": "C2 — Maîtrise",
+          "C1": "C1 — Autonome",
+          "B2": "B2 — Avancé",
+          "B1": "B1 — Intermédiaire",
+          "A2": "A2 — Élémentaire",
+          "A1": "A1 — Débutant"
+        }
+      },
+      "interests": {
+        "title": "Centres d'intérêt",
+        "item": "Centre d'intérêt",
+        "namePlaceholder": "Ex : Photographie, Randonnée, Open source..."
+      },
+      "experience": {
+        "title": "Expériences professionnelles",
+        "newItem": "Nouvelle expérience",
+        "addItem": "Ajouter une expérience",
+        "jobTitle": "Intitulé du poste",
+        "jobTitlePlaceholder": "Ex : Développeur Full Stack",
+        "company": "Entreprise",
+        "companyPlaceholder": "Ex : Acme Corp",
+        "location": "Lieu",
+        "locationPlaceholder": "Ex : Paris, France",
+        "startDate": "Date de début",
+        "endDate": "Date de fin",
+        "isCurrent": "Poste actuel",
+        "description": "Description",
+        "descriptionPlaceholder": "Décrivez vos missions, réalisations et responsabilités..."
+      },
+      "education": {
+        "title": "Formation",
+        "newItem": "Nouvelle formation",
+        "addItem": "Ajouter une formation",
+        "degree": "Diplôme",
+        "degreePlaceholder": "Ex : Master Informatique",
+        "institution": "Établissement",
+        "institutionPlaceholder": "Ex : Université Paris-Saclay",
+        "fieldOfStudy": "Domaine d'études",
+        "fieldOfStudyPlaceholder": "Ex : Génie logiciel",
+        "startDate": "Date de début",
+        "endDate": "Date de fin",
+        "isCurrent": "En cours",
+        "description": "Description",
+        "descriptionPlaceholder": "Projets notables, activités, mention..."
+      },
+      "certifications": {
+        "title": "Certifications",
+        "newItem": "Nouvelle certification",
+        "addItem": "Ajouter une certification",
+        "name": "Nom de la certification",
+        "namePlaceholder": "Ex : AWS Solutions Architect",
+        "issuer": "Organisme émetteur",
+        "issuerPlaceholder": "Ex : Amazon Web Services",
+        "date": "Date d'obtention",
+        "credentialUrl": "Lien de vérification",
+        "credentialUrlPlaceholder": "https://..."
+      },
+      "projects": {
+        "title": "Projets",
+        "newItem": "Nouveau projet",
+        "addItem": "Ajouter un projet",
+        "projectTitle": "Titre du projet",
+        "projectTitlePlaceholder": "Ex : Plateforme de recrutement",
+        "description": "Description",
+        "descriptionPlaceholder": "Contexte, objectifs, résultats...",
+        "url": "Lien du projet",
+        "urlPlaceholder": "https://github.com/...",
+        "technologies": "Technologies",
+        "technologiesPlaceholder": "Ajouter une technologie (Entrée pour valider)",
+        "technologiesHint": "Appuyez sur Entrée pour ajouter une technologie",
+        "startDate": "Date de début",
+        "endDate": "Date de fin"
+      },
+      "achievements": {
+        "title": "Réalisations",
+        "newItem": "Nouvelle réalisation",
+        "addItem": "Ajouter une réalisation",
+        "achievementTitle": "Titre",
+        "achievementTitlePlaceholder": "Ex : 1er prix hackathon national",
+        "date": "Date",
+        "impact": "Impact",
+        "impactPlaceholder": "Ex : +30% de conversion, 10k€ économisés...",
+        "description": "Description",
+        "descriptionPlaceholder": "Contexte et détails de la réalisation..."
+      },
+      "portfolio": {
+        "title": "Portfolio",
+        "item": "Projet portfolio",
+        "addItem": "Ajouter un projet",
+        "titleLabel": "Titre",
+        "titlePlaceholder": "Ex : Site e-commerce, App mobile...",
+        "url": "URL",
+        "urlPlaceholder": "https://monprojet.com",
+        "description": "Description",
+        "descriptionPlaceholder": "Décrivez ce projet...",
+        "imageUrl": "URL de l'image",
+        "imageUrlPlaceholder": "https://example.com/image.png"
+      },
+      "publications": {
+        "title": "Publications",
+        "item": "Publication",
+        "addItem": "Ajouter une publication",
+        "titleLabel": "Titre",
+        "titlePlaceholder": "Ex : Introduction au machine learning...",
+        "publisher": "Éditeur / Revue",
+        "publisherPlaceholder": "Ex : Medium, IEEE, Nature...",
+        "date": "Date de publication",
+        "url": "URL",
+        "urlPlaceholder": "https://lien-publication.com",
+        "description": "Description",
+        "descriptionPlaceholder": "Résumé ou description de la publication..."
+      },
+      "openSource": {
+        "title": "Open Source",
+        "item": "Contribution",
+        "addItem": "Ajouter une contribution",
+        "projectName": "Nom du projet",
+        "projectNamePlaceholder": "Ex : React, Kubernetes, VSCode...",
+        "role": "Rôle",
+        "rolePlaceholder": "Ex : Mainteneur, Contributeur...",
+        "url": "URL du dépôt",
+        "urlPlaceholder": "https://github.com/projet",
+        "description": "Description",
+        "descriptionPlaceholder": "Décrivez votre contribution...",
+        "technologies": "Technologies",
+        "technologiesPlaceholder": "Tapez une technologie et appuyez sur Entrée",
+        "addTechnology": "Ajouter"
+      },
+      "volunteering": {
+        "title": "Bénévolat",
+        "item": "Expérience de bénévolat",
+        "addItem": "Ajouter une expérience",
+        "role": "Rôle",
+        "rolePlaceholder": "Ex : Coordinateur, Animateur...",
+        "organization": "Organisation",
+        "organizationPlaceholder": "Ex : Croix-Rouge, WWF...",
+        "startDate": "Date de début",
+        "endDate": "Date de fin",
+        "isCurrent": "En cours",
+        "description": "Description",
+        "descriptionPlaceholder": "Décrivez vos missions..."
+      },
+      "references": {
+        "title": "Références",
+        "item": "Référence",
+        "addItem": "Ajouter une référence",
+        "name": "Nom complet",
+        "namePlaceholder": "Ex : Marie Martin",
+        "titleLabel": "Titre / Poste",
+        "titlePlaceholder": "Ex : Directrice RH",
+        "company": "Entreprise",
+        "companyPlaceholder": "Ex : Acme Corp",
+        "email": "Email",
+        "emailPlaceholder": "marie.martin@exemple.fr",
+        "phone": "Téléphone",
+        "phonePlaceholder": "+33 6 12 34 56 78"
+      },
+      "links": {
+        "title": "Liens",
+        "item": "Lien",
+        "addItem": "Ajouter un lien",
+        "label": "Libellé",
+        "labelPlaceholder": "Ex : Portfolio, Blog, Twitter...",
+        "url": "URL",
+        "urlPlaceholder": "https://monlien.com"
+      },
+      "custom": {
+        "title": "Section personnalisée",
+        "titleLabel": "Titre de la section",
+        "titlePlaceholder": "Ex : Projets annexes, Publications...",
+        "content": "Contenu",
+        "contentPlaceholder": "Rédigez le contenu de cette section..."
+      }
+    },
+    "sectionTypes": {
+      "PERSONAL_INFO": "Informations personnelles",
+      "SUMMARY": "Résumé",
+      "EXPERIENCE": "Expériences",
+      "EDUCATION": "Formation",
+      "SKILLS": "Compétences",
+      "LANGUAGES": "Langues",
+      "CERTIFICATIONS": "Certifications",
+      "PROJECTS": "Projets",
+      "ACHIEVEMENTS": "Réalisations",
+      "PORTFOLIO": "Portfolio",
+      "PUBLICATIONS": "Publications",
+      "OPEN_SOURCE": "Open Source",
+      "VOLUNTEERING": "Bénévolat",
+      "INTERESTS": "Centres d'intérêt",
+      "REFERENCES": "Références",
+      "LINKS": "Liens",
+      "CUSTOM": "Section personnalisée"
+    },
+    "actions": {
+      "back": "Retour",
+      "publish": "Publier",
+      "drag": "Déplacer la section",
+      "hideSection": "Masquer la section",
+      "showSection": "Afficher la section",
+      "hiddenSection": "Section masquée",
+      "deleteSection": "Supprimer la section",
+      "addSection": "Ajouter une section",
+      "save": "Enregistrer",
+      "cancel": "Annuler",
+      "confirm": "Confirmer",
+      "deleteSectionConfirmTitle": "Supprimer cette section ?",
+      "deleteSectionConfirmDesc": "Cette action est irréversible. Le contenu de cette section sera définitivement supprimé.",
+      "zoomIn": "Zoomer",
+      "zoomOut": "Dézoomer",
+      "zoomReset": "Réinitialiser le zoom",
+      "renameResume": "Renommer ce CV"
+    },
+    "saving": "Enregistrement...",
+    "saved": "Enregistré",
+    "saveError": "Erreur d'enregistrement",
+    "retry": "Réessayer",
+    "status": {
+      "draft": "Brouillon",
+      "published": "Publié",
+      "publishing": "Publication..."
+    },
+    "nav": {
+      "sections": "Sections",
+      "addSection": "Ajouter une section"
+    },
+    "versionLabel": "Version",
+    "progressRegionLabel": "Progression du CV",
+    "sectionsCompleted": "{count} section(s) complétée(s)",
+    "dismiss": "Fermer",
+    "badges": {
+      "sectionLabel": "Badges obtenus",
+      "profileComplete": {
+        "label": "Profil complet",
+        "description": "Votre profil atteint 80% de complétion"
+      },
+      "cvVerified": {
+        "label": "CV vérifié",
+        "description": "Identité vérifiée et CV publié"
+      },
+      "topCandidate": {
+        "label": "Top candidat",
+        "description": "Sélectionné parmi les meilleurs profils"
+      }
+    },
+    "cvs": {
+      "title": "Mes CV",
+      "subtitle": "Gérez vos versions de CV. La version principale est envoyée aux recruteurs.",
+      "empty": "Aucune version de CV. Créez votre premier CV pour commencer.",
+      "createFirst": "Créer mon CV",
+      "createNew": "Nouvelle version",
+      "edit": "Éditer",
+      "download": "Télécharger le PDF",
+      "setDefault": "Définir comme principal",
+      "delete": "Supprimer",
+      "confirmDelete": "Supprimer cette version de CV ?",
+      "defaultBadge": "Principal",
+      "statusDraft": "Brouillon",
+      "statusPublished": "Publié",
+      "statusArchived": "Archivé"
+    },
+    "cv": {
+      "level": {
+        "beginner": "Débutant",
+        "emerging": "En développement",
+        "confirmed": "Confirmé",
+        "strong": "Solide",
+        "expert": "Expert"
+      },
+      "templates": {
+        "default": "Classique Moderne",
+        "modern": "Contemporain",
+        "executive": "Dirigeant",
+        "sidebar": "Avec photo"
+      }
+    },
+    "preview": {
+      "title": "Aperçu",
+      "hide": "Masquer l'aperçu",
+      "show": "Afficher l'aperçu",
+      "ariaLabel": "Aperçu du CV"
+    },
+    "styles": {
+      "classic": "Classique",
+      "anglosaxon": "Anglo-Saxon",
+      "canadian": "Canadien"
+    },
+    "theme": {
+      "label": "Thème",
+      "panelLabel": "Panneau thème",
+      "reset": "Réinitialiser",
+      "accent": "Couleur d'accent",
+      "fontBody": "Police du corps",
+      "fontHeading": "Police des titres",
+      "textSize": "Taille du texte",
+      "nameWeight": "Graisse du nom",
+      "titleStyle": "Style du titre",
+      "sectionWeight": "Graisse des sections",
+      "spacing": "Espacement"
+    },
+    "mobile": {
+      "navLabel": "Navigation mobile",
+      "tabs": {
+        "sections": "Sections",
+        "preview": "Aperçu",
+        "score": "Score",
+        "style": "Style"
+      },
+      "score": {
+        "yourLevel": "Votre niveau",
+        "recommendations": "Recommandations"
+      },
+      "stylePickerTitle": "Style du CV",
+      "addSectionTitle": "Ajouter une section"
+    },
+    "publish": {
+      "title": "Publier votre CV",
+      "description": "En publiant, votre CV sera visible des recruteurs.",
+      "success": "CV publié avec succès !",
+      "error": "Erreur lors de la publication. Veuillez réessayer.",
+      "ready": "Votre CV est prêt à être publié",
+      "incomplete": "Des sections obligatoires sont manquantes",
+      "missingSections": "Sections manquantes",
+      "cancel": "Annuler",
+      "confirm": "Publier"
+    },
+    "topBar": {
+      "back": "Mes CV",
+      "untitled": "CV sans titre",
+      "hidePreview": "Masquer l'aperçu",
+      "showPreview": "Afficher l'aperçu",
+      "publish": "Publier"
+    },
+    "sidebar": {
+      "sections": "Sections",
+      "theme": "Thème"
+    },
+    "readiness": {
+      "incomplete": "Incomplet",
+      "publishable": "Prêt à publier",
+      "complete": "Complet"
+    },
+    "autosave": {
+      "idle": "Modifications non sauvegardées",
+      "saving": "Enregistrement...",
+      "saved": "Enregistré",
+      "error": "Erreur d'enregistrement"
+    },
+    "actions": {
+      "duplicated": "CV dupliqué",
+      "archived": "CV archivé",
+      "setDefault": "CV défini comme principal",
+      "duplicate": "Dupliquer",
+      "archive": "Archiver"
+    },
+    "section": {
+      "drag": "Réordonner",
+      "hide": "Masquer",
+      "show": "Afficher",
+      "delete": "Supprimer",
+      "deleteConfirmTitle": "Supprimer cette section ?",
+      "deleteConfirmDesc": "Le contenu de la section « {section} » sera supprimé définitivement.",
+      "cancel": "Annuler",
+      "deleteConfirm": "Supprimer"
+    },
+    "addSection": "Ajouter une section",
+    "addSectionDescription": "Sélectionnez une section à ajouter à votre CV.",
+    "preview": {
+      "label": "Aperçu"
+    },
+    "list": {
+      "title": "Mes CV",
+      "subtitle": "Gérez vos versions de CV",
+      "create": "Nouveau CV",
+      "untitled": "Sans titre",
+      "score": "Complétion",
+      "edit": "Éditer",
+      "empty": {
+        "title": "Aucun CV",
+        "description": "Créez votre premier CV pour commencer."
+      }
+    },
+    "new": {
+      "title": "Choisir un modèle",
+      "subtitle": "Sélectionnez le modèle de base de votre CV",
+      "cancel": "Annuler",
+      "create": "Créer le CV"
+    },
+    "sections": {
+      "personalInfo": "Informations personnelles",
+      "summary": "Résumé",
+      "experience": "Expériences",
+      "education": "Formation",
+      "skills": "Compétences",
+      "languages": "Langues",
+      "certifications": "Certifications",
+      "projects": "Projets",
+      "achievements": "Réalisations",
+      "portfolio": "Portfolio",
+      "publications": "Publications",
+      "openSource": "Open Source",
+      "volunteering": "Bénévolat",
+      "interests": "Centres d'intérêt",
+      "references": "Références",
+      "links": "Liens",
+      "custom": "Section personnalisée"
+    },
+    "theme": {
+      "template": "Modèle",
+      "accentColor": "Couleur d'accent",
+      "font": "Police",
+      "spacing": "Espacement",
+      "fontSize": "Taille du texte",
+      "templates": {
+        "classic": "Classique",
+        "contemporary": "Contemporain",
+        "executive": "Exécutif"
+      },
+      "spacings": {
+        "compact": "Compact",
+        "normal": "Normal",
+        "relaxed": "Aéré"
+      },
+      "fontSizes": {
+        "small": "Petit",
+        "normal": "Normal",
+        "large": "Grand"
+      }
+    },
+    "personalInfo": {
+      "firstName": "Prénom",
+      "firstNamePlaceholder": "Jean",
+      "lastName": "Nom",
+      "lastNamePlaceholder": "Dupont",
+      "title": "Titre / Profession",
+      "titlePlaceholder": "Développeur Full Stack",
+      "email": "Email",
+      "phone": "Téléphone",
+      "location": "Localisation",
+      "linkedin": "LinkedIn",
+      "website": "Site web",
+      "github": "GitHub"
+    },
+    "summary": {
+      "charRecommended": "caractères recommandés"
+    },
+    "experience": {
+      "newItem": "Nouvelle expérience",
+      "addItem": "Ajouter une expérience",
+      "company": "Entreprise",
+      "position": "Poste",
+      "location": "Lieu",
+      "startDate": "Début",
+      "endDate": "Fin",
+      "currentlyWorking": "Poste actuel",
+      "description": "Description"
+    },
+    "education": {
+      "newItem": "Nouvelle formation",
+      "addItem": "Ajouter une formation",
+      "institution": "Établissement",
+      "degree": "Diplôme",
+      "field": "Domaine",
+      "location": "Lieu",
+      "startDate": "Début",
+      "endDate": "Fin",
+      "ongoing": "En cours",
+      "grade": "Mention / Note",
+      "description": "Description"
+    },
+    "skills": {
+      "skillName": "Compétence",
+      "addSkill": "Ajouter une compétence",
+      "levels": {
+        "beginner": "Débutant",
+        "intermediate": "Intermédiaire",
+        "advanced": "Avancé",
+        "expert": "Expert"
+      }
+    },
+    "languages": {
+      "languageName": "Langue",
+      "addLanguage": "Ajouter une langue",
+      "native": "Langue maternelle"
+    },
+    "certifications": {
+      "newItem": "Nouvelle certification",
+      "addItem": "Ajouter une certification",
+      "name": "Nom",
+      "issuer": "Organisme",
+      "date": "Date d'obtention",
+      "expiryDate": "Date d'expiration",
+      "url": "Lien de vérification"
+    },
+    "projects": {
+      "newItem": "Nouveau projet",
+      "addItem": "Ajouter un projet",
+      "name": "Nom du projet",
+      "description": "Description",
+      "url": "URL",
+      "repoUrl": "Dépôt",
+      "startDate": "Début",
+      "endDate": "Fin",
+      "inProgress": "En cours",
+      "technologies": "Technologies"
+    },
+    "achievements": {
+      "addItem": "Ajouter une réalisation",
+      "title": "Titre",
+      "date": "Date",
+      "issuer": "Organisme",
+      "description": "Description"
+    },
+    "publications": {
+      "newItem": "Nouvelle publication",
+      "addItem": "Ajouter une publication",
+      "title": "Titre",
+      "authors": "Auteurs",
+      "journal": "Revue / Éditeur",
+      "date": "Date",
+      "url": "URL",
+      "doi": "DOI",
+      "description": "Description"
+    },
+    "openSource": {
+      "addItem": "Ajouter une contribution",
+      "project": "Projet",
+      "role": "Rôle",
+      "url": "URL",
+      "description": "Description",
+      "technologies": "Technologies"
+    },
+    "volunteering": {
+      "newItem": "Nouvelle expérience",
+      "addItem": "Ajouter une expérience",
+      "organization": "Organisation",
+      "role": "Rôle",
+      "location": "Lieu",
+      "startDate": "Début",
+      "endDate": "Fin",
+      "ongoing": "En cours",
+      "description": "Description"
+    },
+    "interests": {
+      "interestName": "Intérêt",
+      "addInterest": "Ajouter un intérêt"
+    },
+    "references": {
+      "displayMode": "Affichage",
+      "displayFull": "Afficher les références",
+      "displayOnRequest": "Disponibles sur demande",
+      "name": "Nom",
+      "position": "Poste",
+      "company": "Entreprise",
+      "email": "Email",
+      "addItem": "Ajouter une référence"
+    },
+    "portfolio": {
+      "addItem": "Ajouter un projet",
+      "title": "Titre",
+      "url": "URL",
+      "description": "Description",
+      "tags": "Tags"
+    },
+    "links": {
+      "label": "Libellé",
+      "addLink": "Ajouter un lien"
+    },
+    "custom": {
+      "title": "Titre de la section",
+      "titlePlaceholder": "Ex : Projets personnels",
+      "content": "Contenu"
+    }
+  },
+  "companyCvtheque": {
+    "title": "CVthèque",
+    "subtitle": "Découvrez les profils disponibles",
+    "table": {
+      "candidate": "Candidat",
+      "skills": "Compétences",
+      "available": "Disponible",
+      "actions": "Actions"
+    },
+    "filters": {
+      "skills": "Filtrer par compétences",
+      "skillsPlaceholder": "Rechercher une compétence...",
+      "available": "Disponibles uniquement",
+      "clear": "Réinitialiser",
+      "removeSkill": "Retirer {name}"
+    },
+    "drawer": {
+      "experiences": "Expériences",
+      "noExperience": "Aucune expérience renseignée",
+      "preview": "Aperçu CV",
+      "close": "Fermer",
+      "currentRole": "En poste"
+    },
+    "save": {
+      "save": "Sauvegarder",
+      "saved": "Sauvegardé",
+      "addNote": "Ajouter une note",
+      "notePlaceholder": "Note personnelle sur ce candidat...",
+      "noteLabel": "Note",
+      "confirm": "Confirmer"
+    },
+    "guard": {
+      "title": "Fonctionnalité PRO",
+      "description": "La CVthèque est réservée aux abonnements PRO et ENTERPRISE.",
+      "upgrade": "Passer au PRO"
+    },
+    "viewProfile": "Voir le profil",
+    "available": "Disponible",
+    "unavailable": "Non disponible",
+    "empty": "Aucun candidat ne correspond à vos critères.",
+    "loadMore": "Charger plus",
+    "savedTitle": "Candidats sauvegardés",
+    "noSaved": "Vous n'avez pas encore sauvegardé de candidats."
+  }
+}
