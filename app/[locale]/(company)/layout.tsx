@@ -7,6 +7,7 @@ import { CompanyToastProvider } from "@/components/layout/company-toast-provider
 import { Sidebar, NavSection } from "@/components/layout/sidebar";
 import { DashboardHeaderClient } from "@/components/layout/dashboard-header-client";
 import { BottomNav, BottomNavItem } from "@/components/layout/bottom-nav";
+import { MobileSidebar } from "@/components/layout/mobile-sidebar";
 import { SidebarProvider } from "@/components/layout/sidebar-context";
 import {
   LayoutDashboard, Briefcase, Users, BarChart2,
@@ -145,6 +146,21 @@ export default async function CompanyLayout({
           }
         />
       </aside>
+
+      {/* Mobile sidebar drawer */}
+      <MobileSidebar
+        sections={sidebarSections}
+        footer={
+          planName === "FREE" ? (
+            <div className="mx-3 px-3 py-2.5 rounded-lg bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800">
+              <p className="text-xs font-semibold text-amber-800 dark:text-amber-400">Plan {planName}</p>
+              <p className="text-[10px] text-amber-700 dark:text-amber-500 mt-0.5 leading-tight">
+                Passez au PRO pour accéder à toutes les fonctionnalités
+              </p>
+            </div>
+          ) : undefined
+        }
+      />
 
       {/* Main */}
       <div className="flex-1 flex flex-col overflow-hidden min-w-0">

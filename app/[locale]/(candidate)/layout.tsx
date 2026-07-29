@@ -6,6 +6,7 @@ import { getLocale } from "next-intl/server";
 import { Sidebar, NavSection } from "@/components/layout/sidebar";
 import { DashboardHeaderClient } from "@/components/layout/dashboard-header-client";
 import { BottomNav, BottomNavItem } from "@/components/layout/bottom-nav";
+import { MobileSidebar } from "@/components/layout/mobile-sidebar";
 import { SidebarProvider } from "@/components/layout/sidebar-context";
 import {
   LayoutDashboard, User, FileText, Briefcase,
@@ -95,6 +96,9 @@ export default async function CandidateLayout({
         <aside className="hidden md:flex h-screen shrink-0">
           <Sidebar sections={sidebarSections} className="h-screen" />
         </aside>
+
+        {/* Mobile sidebar drawer */}
+        <MobileSidebar sections={sidebarSections} />
 
         {/* Main */}
         <div className="flex-1 flex flex-col overflow-hidden min-w-0">

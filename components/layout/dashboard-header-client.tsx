@@ -9,7 +9,7 @@ import { signOut } from "next-auth/react";
 import { useRouter } from "next/navigation";
 import { useState, useTransition } from "react";
 import {
-  Sun, Moon, LogOut, User, Settings, ChevronDown, PanelLeft, Loader2,
+  Sun, Moon, LogOut, User, Settings, ChevronDown, PanelLeft, Menu, Loader2,
 } from "lucide-react";
 import {
   DropdownMenu,
@@ -66,7 +66,7 @@ export function DashboardHeaderClient({
 }: DashboardHeaderClientProps) {
   const locale = useLocale();
   const { theme, setTheme } = useTheme();
-  const { toggle } = useSidebar();
+  const { toggle, openMobile } = useSidebar();
   const isDark = theme === "dark";
   const otherLocale = locale === "fr" ? "en" : "fr";
   const router = useRouter();
@@ -85,6 +85,15 @@ export function DashboardHeaderClient({
     <header className="sticky top-0 z-30 h-14 border-b bg-background/95 backdrop-blur-sm flex items-center justify-between px-4 md:px-6 shrink-0">
       {/* Left */}
       <div className="flex items-center gap-2">
+        {/* Sidebar toggle — mobile (hamburger) */}
+        <button
+          onClick={openMobile}
+          className="flex md:hidden items-center justify-center w-8 h-8 rounded-lg text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
+          aria-label="Ouvrir le menu"
+        >
+          <Menu size={20} />
+        </button>
+
         {/* Sidebar toggle — desktop */}
         <button
           onClick={toggle}

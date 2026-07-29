@@ -5,6 +5,7 @@ import { redirect } from "next/navigation";
 import { getLocale } from "next-intl/server";
 import { Sidebar, NavSection } from "@/components/layout/sidebar";
 import { DashboardHeaderClient } from "@/components/layout/dashboard-header-client";
+import { MobileSidebar } from "@/components/layout/mobile-sidebar";
 import { SidebarProvider } from "@/components/layout/sidebar-context";
 import { CompanyToastProvider } from "@/components/layout/company-toast-provider";
 import {
@@ -133,6 +134,9 @@ export default async function AdminLayout({
         <aside className="hidden md:flex h-screen shrink-0">
           <Sidebar sections={adminNav} className="h-screen" />
         </aside>
+
+        {/* Mobile sidebar drawer */}
+        <MobileSidebar sections={adminNav} />
 
         <div className="flex-1 flex flex-col overflow-hidden min-w-0">
           <DashboardHeaderClient
